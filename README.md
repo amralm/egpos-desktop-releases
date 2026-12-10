@@ -12,10 +12,11 @@ Official binary distribution repository for the **EGPOS Cloud Cashier** desktop 
 
 ## Installation
 
-1. Download the latest signed release installer from [Releases](https://github.com/amralm/egpos-desktop-releases/releases/latest) (`EGPOS-Cashier-Setup_<version>_x64-setup.exe`).
+1. Download the official Windows installer (`v1.0.0`, `1.84 MB`): [EGPOS-Cashier-Setup_1.0.0_x64-setup.exe](https://github.com/amralm/egpos-desktop-releases/raw/main/downloads/v1.0.0/EGPOS-Cashier-Setup_1.0.0_x64-setup.exe) (or see [Releases](https://github.com/amralm/egpos-desktop-releases/releases/tag/v1.0.0)).
 2. Run the installer on Windows 10 or Windows 11 (64-bit).
 3. From your store dashboard (**App Marketplace** or **Settings -> Staff & POS**), click **Open My Store in Windows Cashier** (`egpos://connect?...`) to pair your store with one click.
 
 ## Release Integrity
 
-Check [`latest.json`](https://raw.githubusercontent.com/amralm/egpos-desktop-releases/main/latest.json) for the current version number, byte size, and SHA-256 verification checksum.
+- **v1.0.0 SHA-256**: `7fde185f6125292912dcfacdb04291e70da4e1c115debd66bc903d92a35c0b9d`
+- Check [`latest.json`](https://raw.githubusercontent.com/amralm/egpos-desktop-releases/main/latest.json) for the current version number, byte size, and SHA-256 verification checksum.
