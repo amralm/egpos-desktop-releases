@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "platform": "windows-x86_64",
+  "os_support": "Windows 10 / 11 (64-bit)",
+  "released_at": "2026-12-10T16:19:25Z",
+  "size_bytes": 1933204,
+  "size_mb": 1.84,
+  "sha256": "7fde185f6125292912dcfacdb04291e70da4e1c115debd66bc903d92a35c0b9d",
+  "url": "https://github.com/amralm/egpos-desktop-releases/releases/download/v1.0.0/EGPOS-Cashier-Setup_1.0.0_x64-setup.exe",
+  "notes_ar": "الإصدار الرسمي الأول لبرنامج الكاشير السحابي للويندوز: طباعة حرارية صامتة مع فتح الدرج تلقائياً، تعرف مباشر على طابعات USB والشبكة، حماية ضربة مسدس الباركود، وإشعارات فورية لطلبات المتجر الإلكتروني."
+}
