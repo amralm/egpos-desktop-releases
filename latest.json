@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.0",
-    "platform":  "windows-x86_64",
-    "os_requirement":  "Windows 7 SP1 / 10 / 11 (64-bit)",
-    "released_at":  "2026-12-16T02:26:55Z",
-    "size_bytes":  1551849,
-    "size_mb":  1.48,
-    "sha256":  "a21af87f7b6f641cd8af31cd30f64a220f4f51e8787279a5bb758782057f70fb",
-    "url":  "https://github.com/amralm/egpos-desktop-releases/raw/main/downloads/v1.1.0/EGPOS-Cashier-Setup_1.1.0_x64-setup.exe",
-    "notes_ar":  "تحديث v1.1.0: دعم كامل لويندوز 7 SP1 و10 و11، ووضع الأجهزة الضعيفة (2-4 جيجابايت رام) تلقائياً لتقليل استهلاك الذاكرة، وطباعة عربية حرارية بتشكيل GDI متصلة مباشرة بالطابعات، مع اختيار الطابعة النشطة وفتح درج النقود من الواجهة ومن أيقونة الساعة، والعمل بوضع جسر الطباعة الخلفي تلقائياً عند غياب WebView2 على ويندوز 7."
+  "version": "1.2.0",
+  "platform": "windows-x86_64",
+  "os_requirement": "Windows 7 SP1 / 10 / 11 (64-bit)",
+  "released_at": "2026-12-18T01:50:00Z",
+  "size_bytes": 2367380,
+  "size_mb": 2.26,
+  "sha256": "015b4a8fb2334880d6e6f176d2659a00b4dbe7f4d921806226f9c92155d375cf",
+  "url": "https://github.com/amralm/egpos-desktop-releases/raw/main/downloads/v1.2.0/EGPOS-Cashier-Setup_1.2.0_x64-setup.exe",
+  "notes_ar": "تحديث v1.2.0: إضافة الخزينة المحلية المحمية للبيع النقدي (الكاش) في طوارئ انقطاع الإنترنت وحفظ الفواتير من الضياع حتى عند انقطاع الكهرباء المفاجئ، مع بحث فوري بالباركود والاسم وطباعة حرارية عربية صامتة وفتح الدرج ودعم ويندوز 7 SP1 و10 و11."
 }
