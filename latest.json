@@ -1,11 +1,11 @@
 {
-  "version": "1.2.0",
-  "platform": "windows-x86_64",
-  "os_requirement": "Windows 7 SP1 / 10 / 11 (64-bit)",
-  "released_at": "2026-12-18T01:50:00Z",
-  "size_bytes": 2367380,
-  "size_mb": 2.26,
-  "sha256": "015b4a8fb2334880d6e6f176d2659a00b4dbe7f4d921806226f9c92155d375cf",
-  "url": "https://github.com/amralm/egpos-desktop-releases/raw/main/downloads/v1.2.0/EGPOS-Cashier-Setup_1.2.0_x64-setup.exe",
-  "notes_ar": "تحديث v1.2.0: إضافة الخزينة المحلية المحمية للبيع النقدي (الكاش) في طوارئ انقطاع الإنترنت وحفظ الفواتير من الضياع حتى عند انقطاع الكهرباء المفاجئ، مع بحث فوري بالباركود والاسم وطباعة حرارية عربية صامتة وفتح الدرج ودعم ويندوز 7 SP1 و10 و11."
+    "version":  "1.2.1",
+    "platform":  "windows-x86_64",
+    "os_requirement":  "Windows 7 SP1 / 10 / 11 (64-bit)",
+    "released_at":  "2026-12-18T10:10:58Z",
+    "size_bytes":  2199126,
+    "size_mb":  2.1,
+    "sha256":  "02ec39d1d9083fdc39c014c039b6993f26ea894495ce0aa8339ad8d8e9e6dae8",
+    "url":  "https://github.com/amralm/egpos-desktop-releases/raw/main/downloads/v1.2.1/EGPOS-Cashier-Setup_1.2.1_x64-setup.exe",
+    "notes_ar":  "تحديث v1.2.1: استعادة التوافق الفعلي الكامل مع ويندوز 7 SP1 و10 و11 بربط مكتبات التوافق الأصلية بدون أي اعتماد على مكتبات ويندوز 8+، مع الخزينة المحلية المحمية (SQLite WAL + تشفير DPAPI + بحث عربي وباركود فوري) للبيع النقدي في طوارئ انقطاع الإنترنت وحماية الفواتير عند انقطاع الكهرباء."
 }
