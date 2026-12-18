@@ -1,11 +1,11 @@
 {
-    "version":  "1.2.1",
+    "version":  "1.2.2",
     "platform":  "windows-x86_64",
     "os_requirement":  "Windows 7 SP1 / 10 / 11 (64-bit)",
-    "released_at":  "2026-12-18T10:10:58Z",
-    "size_bytes":  2199126,
+    "released_at":  "2026-12-18T17:48:23Z",
+    "size_bytes":  2200446,
     "size_mb":  2.1,
-    "sha256":  "02ec39d1d9083fdc39c014c039b6993f26ea894495ce0aa8339ad8d8e9e6dae8",
-    "url":  "https://github.com/amralm/egpos-desktop-releases/raw/main/downloads/v1.2.1/EGPOS-Cashier-Setup_1.2.1_x64-setup.exe",
-    "notes_ar":  "تحديث v1.2.1: استعادة التوافق الفعلي الكامل مع ويندوز 7 SP1 و10 و11 بربط مكتبات التوافق الأصلية بدون أي اعتماد على مكتبات ويندوز 8+، مع الخزينة المحلية المحمية (SQLite WAL + تشفير DPAPI + بحث عربي وباركود فوري) للبيع النقدي في طوارئ انقطاع الإنترنت وحماية الفواتير عند انقطاع الكهرباء."
+    "sha256":  "4114a93eab219c2ab4925824cc02ba7904b06bab2ac57f378b46b2193035d181",
+    "url":  "https://github.com/amralm/egpos-desktop-releases/raw/main/downloads/v1.2.2/EGPOS-Cashier-Setup_1.2.2_x64-setup.exe",
+    "notes_ar":  "تحديث v1.2.2: إصلاح فحص الاتصال في شاشة الإطلاق لإزالة تنبيه انقطاع الإنترنت الوهمي (CORS)، وربط فحص التحديثات بالإصدار الحقيقي للتطبيق لمنع تنبيه التحديث المتكرر، مع استمرار التوافق الكامل مع ويندوز 7 SP1 و10 و11 والخزينة المحلية المحمية."
 }
