@@ -1,11 +1,11 @@
 {
-    "version":  "1.3.0",
+    "version":  "1.4.0",
     "platform":  "windows-x86_64",
     "os_requirement":  "Windows 7 SP1 / 10 / 11 (64-bit)",
-    "released_at":  "2026-12-31T16:15:00Z",
-    "size_bytes":  2412909,
-    "size_mb":  2.3,
-    "sha256":  "ad2dd8fea7fab82a07398e430d1f2a3b9491078c32afb43f48d06cd775f3e42c",
-    "url":  "https://github.com/amralm/egpos-desktop-releases/raw/main/downloads/v1.3.0/EGPOS-Cashier-Setup_1.3.0_x64-setup.exe",
-    "notes_ar":  "تحديث v1.3.0: اكتشاف تلقائي ذكي لطابعات الكاشير الحرارية ومسدسات الباركود الليزر USB وBluetooth، وتحسين الطباعة الحرارية العربية عالية الدقة، مع دعم خزينة الطوارئ النقدية المحلية والتوافق الكامل مع ويندوز 7 SP1 و10 و11."
+    "released_at":  "2026-12-31T22:43:00Z",
+    "size_bytes":  2575139,
+    "size_mb":  2.46,
+    "sha256":  "8828c5df849aea194682470ecace5443d2b2139673ecc75002a7764ed591884c",
+    "url":  "https://github.com/amralm/egpos-desktop-releases/raw/main/downloads/v1.4.0/EGPOS-Cashier-Setup_1.4.0_x64-setup.exe",
+    "notes_ar":  "تحديث v1.4.0: تشغيل كاشير أوفلاين كامل بدون إنترنت من لحظة الفتح (Cold-Start Offline POS)، ترخيص مشفّر وموقّع بـ Ed25519 مرتبط ببصمة العتاد مع ساعة ثلاثية مقاومة للتلاعب، وصلاحيات مدير/كاشير محلية عبر Argon2id وDPAPI مع موافقة مدير فورية ومزامنة تلقائية ثنائية الاتجاه عند عودة الاتصال."
 }
