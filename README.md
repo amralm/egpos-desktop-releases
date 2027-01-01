@@ -2,13 +2,13 @@
 
 Official public distribution channel for Windows desktop installers of **EGPOS Cashier** (Windows 7 SP1 / 10 / 11 64-bit).
 
-- **Latest Version:** `v1.4.0`
-- **Direct Windows Installer (`64-bit`):** [EGPOS-Cashier-Setup_1.4.0_x64-setup.exe](https://github.com/amralm/egpos-desktop-releases/raw/main/downloads/v1.4.0/EGPOS-Cashier-Setup_1.4.0_x64-setup.exe)
-- **SHA-256 Checksum:** `8828c5df849aea194682470ecace5443d2b2139673ecc75002a7764ed591884c`
+- **Latest Version:** `v2.1.0`
+- **Direct Windows Installer (`64-bit`):** [EGPOS-Cashier-Setup_2.1.0_x64-setup.exe](https://github.com/amralm/egpos-desktop-releases/raw/main/downloads/v2.1.0/EGPOS-Cashier-Setup_2.1.0_x64-setup.exe)
+- **File Verification Checksum:** `9f979186932c06bcd33be17ca9f1269c6aba1a412e719b1ad7e4affee57a19e5`
 - **Release Metadata Feed:** [`latest.json`](https://raw.githubusercontent.com/amralm/egpos-desktop-releases/main/latest.json)
 
-## What's New in v1.4.0
+## What's New in v2.1.0
 
-- **Zero-Internet Cold-Start Offline POS:** Launches directly into a standalone local Arabic POS interface without any internet connection, backed by SQLite WAL + `synchronous=FULL` + FTS5 Arabic search and direct ESC/POS printing.
-- **Hardware-Bound Ed25519 Subscription Licensing:** Verifies server-signed `license_envelope` payloads against embedded Ed25519 public keys, hardware fingerprint (`MachineGuid` + DPAPI), configurable offline check-in windows (`1..336h`), and a Tri-Anchor Monotonic Clock that locks billing on expiry or rollback tampering.
-- **Offline Manager vs. Cashier RBAC (Argon2id + DPAPI):** Signed staff roster verification with 1-tap staff cards + account passwords, 5-fail cooldown (`429`), single-use Manager Override audit tokens, and automatic bidirectional sync upon reconnect.
+- **Unified Native Single-UI Cashier:** Runs the exact same storefront POS interface locally at native desktop speed with automatic background updates and zero UI divergence.
+- **Offline Risk Ladder & Bidirectional Sync:** Works smoothly during internet outages according to the store manager's progressive safety controls and syncs all invoices, shifts, and inventory changes automatically upon reconnection.
+- **Smart Hardware Auto-Discovery:** Automatic detection for thermal receipt printers, barcode label printers, office printers, cash drawers, and USB laser barcode scanners with Arabic keyboard protection on Windows 7 SP1, 10, and 11.

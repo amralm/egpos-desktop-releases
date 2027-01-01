@@ -1,3 +1,4 @@
+9f979186932c06bcd33be17ca9f1269c6aba1a412e719b1ad7e4affee57a19e5  downloads/v2.1.0/EGPOS-Cashier-Setup_2.1.0_x64-setup.exe
 8828c5df849aea194682470ecace5443d2b2139673ecc75002a7764ed591884c  downloads/v1.4.0/EGPOS-Cashier-Setup_1.4.0_x64-setup.exe
 ad2dd8fea7fab82a07398e430d1f2a3b9491078c32afb43f48d06cd775f3e42c  downloads/v1.3.0/EGPOS-Cashier-Setup_1.3.0_x64-setup.exe
 4114a93eab219c2ab4925824cc02ba7904b06bab2ac57f378b46b2193035d181  downloads/v1.2.2/EGPOS-Cashier-Setup_1.2.2_x64-setup.exe

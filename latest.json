@@ -1,11 +1,11 @@
 {
-    "version":  "1.4.0",
-    "platform":  "windows-x86_64",
-    "os_requirement":  "Windows 7 SP1 / 10 / 11 (64-bit)",
-    "released_at":  "2026-12-31T22:43:00Z",
-    "size_bytes":  2575139,
-    "size_mb":  2.46,
-    "sha256":  "8828c5df849aea194682470ecace5443d2b2139673ecc75002a7764ed591884c",
-    "url":  "https://github.com/amralm/egpos-desktop-releases/raw/main/downloads/v1.4.0/EGPOS-Cashier-Setup_1.4.0_x64-setup.exe",
-    "notes_ar":  "تحديث v1.4.0: تشغيل كاشير أوفلاين كامل بدون إنترنت من لحظة الفتح (Cold-Start Offline POS)، ترخيص مشفّر وموقّع بـ Ed25519 مرتبط ببصمة العتاد مع ساعة ثلاثية مقاومة للتلاعب، وصلاحيات مدير/كاشير محلية عبر Argon2id وDPAPI مع موافقة مدير فورية ومزامنة تلقائية ثنائية الاتجاه عند عودة الاتصال."
+  "version": "2.1.0",
+  "platform": "windows-x86_64",
+  "os_requirement": "Windows 7 SP1 / 10 / 11 (64-bit)",
+  "released_at": "2027-01-01T11:58:00Z",
+  "size_bytes": 4407576,
+  "size_mb": 4.2,
+  "sha256": "9f979186932c06bcd33be17ca9f1269c6aba1a412e719b1ad7e4affee57a19e5",
+  "url": "https://github.com/amralm/egpos-desktop-releases/raw/main/downloads/v2.1.0/EGPOS-Cashier-Setup_2.1.0_x64-setup.exe",
+  "notes_ar": "تحديث v2.1.0: واجهة كاشير موحّدة فائقة السرعة تعمل بدون إنترنت مع مزامنة تلقائية ثنائية الاتجاه فور عودة الاتصال، وسلّم الصلاحيات التدريجي لحماية مبيعات ومخزون المتجر، واكتشاف تلقائي للطابعات الحرارية ومسدسات الليزر مع دعم كامل لويندوز 7 و10 و11."
 }
