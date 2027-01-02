@@ -1,11 +1,11 @@
 {
-  "version": "2.1.1",
+  "version": "2.1.2",
   "platform": "windows-x86_64",
   "os_requirement": "Windows 7 SP1 / 10 / 11 (64-bit)",
-  "released_at": "2027-01-01T13:10:00Z",
-  "size_bytes": 4383593,
-  "size_mb": 4.2,
-  "sha256": "1fa26e41d4258f70b0c63a803570f0807cffd8c2e0267a990fd78c65924a78de",
-  "url": "https://github.com/amralm/egpos-desktop-releases/raw/main/downloads/v2.1.1/EGPOS-Cashier-Setup_2.1.1_x64-setup.exe",
-  "notes_ar": "تحديث v2.1.1: إصلاح فوري لمشكلة عدم العثور على الواجهة عند تشغيل البرنامج على أجهزة العملاء، ودمج واجهة الإنتاج المحدّثة داخل ملف البرنامج نفسه، وتحسين تسجيل الدخول الأول وتوجيه المتجر تلقائياً مع دعم كامل لويندوز 7 و10 و11."
+  "released_at": "2027-01-02T09:28:00Z",
+  "size_bytes": 4828274,
+  "size_mb": 4.6,
+  "sha256": "5d67da0afd05c4cdf2d85c0afeee2bd2dc238329d089a9664f35540dc709be99",
+  "url": "https://github.com/amralm/egpos-desktop-releases/raw/main/downloads/v2.1.2/EGPOS-Cashier-Setup_2.1.2_x64-setup.exe",
+  "notes_ar": "تحديث v2.1.2: استقرار كامل لكاشير الويندوز والبيع التلقائي بدون إنترنت، ورصد فوري وتنبيه واضح لصاحب المتجر بأي فروقات أو تعارضات أثناء الانقطاع مع تسويتها بضغطة واحدة، وتوافق شامل مع ويندوز 7 و10 و11."
 }
